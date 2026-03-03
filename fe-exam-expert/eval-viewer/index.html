@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FE試験 進捗ダッシュボード</title>
+  <style>
+    body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; background: #f5f5f5; }
+    h1 { color: #333; border-bottom: 2px solid #4a90d9; padding-bottom: 8px; }
+    .score-card { background: white; border-radius: 8px; padding: 20px; margin: 16px 0; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    .target { color: #4a90d9; font-weight: bold; }
+    .pass { color: #27ae60; }
+    .fail { color: #e74c3c; }
+    canvas { max-width: 100%; }
+    table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+    th, td { padding: 8px 12px; text-align: left; border-bottom: 1px solid #ddd; }
+    th { background: #4a90d9; color: white; }
+  </style>
+</head>
+<body>
+  <h1>FE試験 進捗ダッシュボード</h1>
+
+  <div class="score-card">
+    <h2>目標スコア</h2>
+    <p>科目A：<span class="target">700点以上</span> ／ 科目B：<span class="target">700点以上</span></p>
+    <p>合格ライン：各600点（1000点満点）</p>
+  </div>
+
+  <div class="score-card">
+    <h2>スコア推移</h2>
+    <canvas id="scoreChart" height="200"></canvas>
+  </div>
+
+  <div class="score-card">
+    <h2>記録一覧</h2>
+    <table id="scoreTable">
+      <thead>
+        <tr><th>日付</th><th>種別</th><th>科目A</th><th>科目B</th><th>メモ</th></tr>
+      </thead>
+      <tbody id="scoreBody">
+        <tr><td colspan="5" style="text-align:center; color:#999;">assets/scores/progress.csv からデータを読み込んでください</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="chart.js"></script>
+</body>
+</html>

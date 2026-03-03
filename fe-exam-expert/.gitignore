@@ -1,0 +1,38 @@
+# 依存パッケージ
+node_modules/
+vendor/bundle/
+
+# 環境変数・秘密情報
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets.yml
+
+# ログ・キャッシュ
+*.log
+tmp/
+.cache/
+.DS_Store
+Thumbs.db
+
+# エディタ設定
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ビルド成果物
+dist/
+build/
+*.min.js
+*.min.css
+
+# 個人スコアデータ（共有しない場合）
+# assets/scores/
+# eval-viewer/data/personal/
+
+# OS生成ファイル
+.DS_Store
+desktop.ini
