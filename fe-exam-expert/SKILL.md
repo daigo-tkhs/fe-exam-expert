@@ -16,7 +16,7 @@
 | 試験形式 | CBT方式（通年実施） |
 | 出題形式 | 科目A：多肢選択式 60問 / 科目B：多肢選択式 20問 |
 | 合格基準 | 科目A・科目Bともに600点以上（1000点満点） |
-| 対象シラバス | Ver.8.2（令和8年度最新） |
+| 対象シラバス | Ver.9.2（令和6年度〜最新、2026年1月改訂） |
 
 ---
 
@@ -96,7 +96,8 @@
 
 ## 参照すべきシラバス・公式資料
 
-- IPA 公式シラバス Ver.8.2: https://www.ipa.go.jp/shiken/syllabus/fe.html
+- IPA 公式シラバス Ver.9.2: https://www.ipa.go.jp/shiken/syllabus/gaiyou.html
+- シラバス改訂詳細: references/syllabus-diff.md を参照
 - サンプル問題（科目B）: https://www.ipa.go.jp/shiken/mondai-kaiotu/fe.html
 - `references/syllabus-diff.md` にVer.8.1→8.2の変更点をまとめる
 
