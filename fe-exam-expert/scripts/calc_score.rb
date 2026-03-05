@@ -34,16 +34,15 @@ def record_score
   show_result(subject_a, subject_b)
 end
 
+def score_status(score)
+  return '目標達成!' if score >= TARGET_SCORE
+  score >= PASS_SCORE ? '合格圏' : '要強化'
+end
+
 def show_result(subject_a, subject_b)
   puts "\n--- 判定 ---"
-  if subject_a
-    status = subject_a >= TARGET_SCORE ? '目標達成!' : subject_a >= PASS_SCORE ? '合格圏' : '要強化'
-    puts "科目A: #{subject_a}点 → #{status}"
-  end
-  if subject_b
-    status = subject_b >= TARGET_SCORE ? '目標達成!' : subject_b >= PASS_SCORE ? '合格圏' : '要強化'
-    puts "科目B: #{subject_b}点 → #{status}"
-  end
+  puts "科目A: #{subject_a}点 → #{score_status(subject_a)}" if subject_a
+  puts "科目B: #{subject_b}点 → #{score_status(subject_b)}" if subject_b
 end
 
 def show_history

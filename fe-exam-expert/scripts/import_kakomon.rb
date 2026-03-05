@@ -74,9 +74,8 @@ class KakomonParser
   def self.parse(path)
     raise "CSVファイルが見つかりません: #{path}" unless File.exist?(path)
 
-    rows = CSV.read(path, headers: true, encoding: 'UTF-8')
-    # BOM付きUTF-8への対応
-    rows = CSV.read(path, headers: true, encoding: 'BOM|UTF-8') if rows.headers.first&.start_with?("\xEF")
+    # BOM|UTF-8 は BOM なしファイルでも安全に動作する
+    rows = CSV.read(path, headers: true, encoding: 'BOM|UTF-8')
 
     col_map = detect_columns(rows.headers)
     puts "  列マッピング: #{col_map.map { |k, v| "#{k}=#{v}" }.join(', ')}"
@@ -110,7 +109,9 @@ class KakomonParser
 
   def self.parse_date(val)
     return nil if val.nil?
-    Date.parse(val.strip) rescue nil
+    Date.parse(val.strip)
+  rescue ArgumentError, TypeError
+    nil
   end
 end
 

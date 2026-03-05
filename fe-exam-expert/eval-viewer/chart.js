@@ -20,14 +20,16 @@ if (canvas) {
   ctx.textAlign = 'center';
   ctx.fillText('スコアデータを記録するとグラフが表示されます', 350, 100);
   // 合格ライン
+  // 合格ライン: 600/1000 = 60% → 上から40% → y = 200 * 0.4 = 80
+  const passY = canvas.height * (1 - 600 / 1000);
   ctx.strokeStyle = '#e74c3c';
   ctx.setLineDash([5, 5]);
   ctx.beginPath();
-  ctx.moveTo(0, 140);  // 600/1000 = 60% → y=140 (200*0.7)
-  ctx.lineTo(700, 140);
+  ctx.moveTo(0, passY);
+  ctx.lineTo(700, passY);
   ctx.stroke();
   ctx.fillStyle = '#e74c3c';
   ctx.font = '12px sans-serif';
   ctx.textAlign = 'left';
-  ctx.fillText('合格ライン (600点)', 10, 135);
+  ctx.fillText('合格ライン (600点)', 10, passY - 5);
 }
