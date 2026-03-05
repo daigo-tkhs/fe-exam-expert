@@ -1,0 +1,10 @@
+{
+  "check_in_time": "08:00",
+  "difficulty_mode": "Standard",
+  "focus_on_new_syllabus": true,
+  "_comments": {
+    "check_in_time": "学習確認のタイミング（HH:MM形式）",
+    "difficulty_mode": "'Standard' または 'Hard'（今日の難問を1問必ず含む）",
+    "focus_on_new_syllabus": "trueにするとVer.9.2差分項目（ネットワーク新規格・法務等）を優先出題"
+  }
+}

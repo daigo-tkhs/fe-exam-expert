@@ -36,3 +36,6 @@ build/
 # OS生成ファイル
 .DS_Store
 desktop.ini
+
+# 自動生成ドリルファイル（毎日上書きされる一時ファイル）
+assets/scores/today_drill.json
