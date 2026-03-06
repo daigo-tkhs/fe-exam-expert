@@ -325,6 +325,10 @@ begin
     puts "更新をスキップしました。"
   end
 
+  print "4. summary.json を更新中..."
+  require_relative 'build_summary'
+  SummaryBuilder.build!
+
 rescue => e
   puts "\nエラー: #{e.message}"
   puts e.backtrace.first(3).join("\n")

@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-03-06 23:47",
+  "drill_by_theme": {},
+  "recent_sessions": [],
+  "weak_categories": [
+    {
+      "priority": "high",
+      "category": "メモリ",
+      "large_cat": "コンピュータシステム",
+      "correct_rate": 0.0,
+      "attempts": 2,
+      "is_new_syllabus": false
+    },
+    {
+      "priority": "high",
+      "category": "アルゴリズムとプログラミング",
+      "large_cat": "基礎理論",
+      "correct_rate": 0.0,
+      "attempts": 3,
+      "is_new_syllabus": true
+    },
+    {
+      "priority": "high",
+      "category": "データベース",
+      "large_cat": "技術要素",
+      "correct_rate": 0.25,
+      "attempts": 4,
+      "is_new_syllabus": true
+    },
+    {
+      "priority": "high",
+      "category": "ネットワーク",
+      "large_cat": "技術要素",
+      "correct_rate": 0.25,
+      "attempts": 4,
+      "is_new_syllabus": true
+    },
+    {
+      "priority": "medium",
+      "category": "システム開発技術",
+      "large_cat": "技術要素",
+      "correct_rate": 0.5,
+      "attempts": 2,
+      "is_new_syllabus": false
+    },
+    {
+      "priority": "medium",
+      "category": "基礎理論",
+      "large_cat": "基礎理論",
+      "correct_rate": 0.5,
+      "attempts": 2,
+      "is_new_syllabus": false
+    },
+    {
+      "priority": "medium",
+      "category": "プロジェクトマネジメント",
+      "large_cat": "マネジメント",
+      "correct_rate": 0.5,
+      "attempts": 2,
+      "is_new_syllabus": false
+    }
+  ],
+  "score_history": []
+}

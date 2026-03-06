@@ -149,3 +149,6 @@ drill.each_with_index do |q, i|
 end
 
 puts "\n=> #{OUTPUT_PATH} に保存しました。"
+
+require_relative 'build_summary'
+SummaryBuilder.build!
